@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login de usuário</title>
+    <link rel="stylesheet" href="/Página-carros/style-carros.css">
+</head>
+<body>
+    <h1>Login de usuário</h1>
+    <p><%= mensagem %></p>
+    <form class="formulario" action="/carros/login" method="post">
+        <p><label for="login">Login:</label></p>
+        <input type="text" id="login" name="login" required>
+        <p><label for="senha">Senha:</label></p>
+        <input type="password" id="senha" name="senha" maxlength="128" required>
+        <p><button type="submit">Entrar</button></p>
+    </form>
+    <p>Não possui cadastro? <a href="/carros/cadastro">Cadastre-se</a></p>
+    <a href="/carros">Voltar para carros</a>
+</body>
+</html>

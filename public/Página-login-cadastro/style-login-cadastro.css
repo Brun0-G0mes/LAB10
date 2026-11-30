@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(8, 2, 40);
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 50px;
+}
+
+form {
+    width: 300px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgb(30, 23, 66);
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+input {
+    padding: 8px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+}
+
+a {
+    color: lightblue;
+}
+
+a:hover {
+    color: cyan;
+}
+
+.sucesso {
+    color: lightgreen;
+}
+
+.erro {
+    color: lightcoral;
+}

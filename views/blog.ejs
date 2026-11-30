@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Blog</title>
+        <link rel="stylesheet" href="/Página-blog/style-blog.css">
+    </head>
+
+    <body>
+
+        <form action="/cadastrar_post" method="get">
+            <button type="submit">Cria Post</button>
+        </form>
+
+        <% for (let i = 0; i < posts.length; i++) { %>
+            <div class="post">
+                <h3><%= posts[i].titulo %></h3>
+                <p><%= posts[i].resumo %></p>
+                <p><%= posts[i].conteudo %></p>
+            </div>
+        <% } %>
+
+    </body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerência de carros</title>
+    <link rel="stylesheet" href="/Página-carros/style-carros.css">
+</head>
+<body>
+    <h1>Gerência de carros</h1>
+    <p>Bem-vindo(a), <%= usuario.nome %>!</p>
+    <nav>
+        <a href="/carros/cadastrar">Cadastrar novo carro</a>
+        <a href="/carros">Listagem de carros</a>
+        <form class="sair" action="/carros/sair" method="post"><button>Sair</button></form>
+    </nav>
+    <% if (carros.length === 0) { %>
+        <p>Nenhum carro cadastrado.</p>
+    <% } else { %>
+        <div class="tabela">
+            <table>
+                <tr><th>Marca</th><th>Modelo</th><th>Ano</th><th>Quantidade disponível</th><th>Ações</th></tr>
+                <% for (let i = 0; i < carros.length; i++) { %>
+                    <tr>
+                        <td><%= carros[i].marca %></td>
+                        <td><%= carros[i].modelo %></td>
+                        <td><%= carros[i].ano %></td>
+                        <td>
+                            <%= carros[i].qtde_disponivel %>
+                            <% if (carros[i].qtde_disponivel === 0) { %>
+                                <span class="esgotado">Esgotado</span>
+                            <% } %>
+                        </td>
+                        <td class="acoes">
+                            <form action="/carros/atualizar/<%= carros[i]._id %>" method="get">
+                                <button>Atualizar</button>
+                            </form>
+                            <form action="/carros/vender/<%= carros[i]._id %>" method="post">
+                                <button <% if (carros[i].qtde_disponivel === 0) { %>disabled<% } %>>Vender</button>
+                            </form>
+                            <form action="/carros/remover/<%= carros[i]._id %>" method="post" onsubmit="return confirm('Remover este carro?');">
+                                <button>Remover</button>
+                            </form>
+                        </td>
+                    </tr>
+                <% } %>
+            </table>
+        </div>
+    <% } %>
+</body>
+</html>

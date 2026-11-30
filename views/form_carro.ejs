@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro / Atualização de carro</title>
+    <link rel="stylesheet" href="/Página-carros/style-carros.css">
+</head>
+<body>
+    <h1><%= carro ? "Atualizar carro" : "Cadastrar novo carro" %></h1>
+    <form class="formulario" action="<%= carro ? '/carros/atualizar/' + carro._id : '/carros/cadastrar' %>" method="post">
+        <p><label for="marca">Marca:</label></p>
+        <input type="text" id="marca" name="marca" value="<%= carro ? carro.marca : '' %>" required>
+        <p><label for="modelo">Modelo:</label></p>
+        <input type="text" id="modelo" name="modelo" value="<%= carro ? carro.modelo : '' %>" required>
+        <p><label for="ano">Ano:</label></p>
+        <input type="number" id="ano" name="ano" min="1886" max="9999" step="1" value="<%= carro ? carro.ano : '' %>" required>
+        <p><label for="qtde_disponivel">Quantidade disponível:</label></p>
+        <input type="number" id="qtde_disponivel" name="qtde_disponivel" min="0" step="1" value="<%= carro ? carro.qtde_disponivel : '' %>" required>
+        <p><button type="submit"><%= carro ? "Atualizar" : "Cadastrar" %></button></p>
+    </form>
+    <a href="/carros/gerencia">Voltar para gerência</a>
+</body>
+</html>

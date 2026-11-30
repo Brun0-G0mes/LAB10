@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros disponíveis</title>
+    <link rel="stylesheet" href="/Página-carros/style-carros.css">
+</head>
+<body>
+    <h1>Carros disponíveis</h1>
+    <nav>
+        <a href="/">Projetos</a>
+        <% if (usuario) { %>
+            <a href="/carros/gerencia">Gerenciar carros</a>
+            <form class="sair" action="/carros/sair" method="post"><button>Sair</button></form>
+        <% } else { %>
+            <a href="/carros/cadastro">Cadastro</a>
+            <a href="/carros/login">Login / Gerenciar carros</a>
+        <% } %>
+    </nav>
+    <% if (carros.length === 0) { %>
+        <p>Nenhum carro cadastrado.</p>
+    <% } else { %>
+        <div class="tabela">
+            <table>
+                <tr><th>Marca</th><th>Modelo</th><th>Ano</th><th>Quantidade disponível</th></tr>
+                <% for (let i = 0; i < carros.length; i++) { %>
+                    <tr>
+                        <td><%= carros[i].marca %></td>
+                        <td><%= carros[i].modelo %></td>
+                        <td><%= carros[i].ano %></td>
+                        <td>
+                            <%= carros[i].qtde_disponivel %>
+                            <% if (carros[i].qtde_disponivel === 0) { %>
+                                <span class="esgotado">Esgotado</span>
+                            <% } %>
+                        </td>
+                    </tr>
+                <% } %>
+            </table>
+        </div>
+    <% } %>
+</body>
+</html>

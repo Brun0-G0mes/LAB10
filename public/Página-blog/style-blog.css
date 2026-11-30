@@ -1,0 +1,49 @@
+body {
+    background-color: #eeeeee;
+    text-align: center;
+    margin: 5px;
+    color: black;
+}
+
+button {
+    font-size: 16px;
+}
+
+.formulario {
+    width: 230px;
+    max-width: 100%;
+    margin: auto;
+    text-align: left;
+    font-size: 18px;
+}
+
+.formulario input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.formulario button {
+    display: block;
+    margin: auto;
+}
+
+.post {
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 6px;
+    padding: 8px;
+    margin: 12px auto;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.post h3 {
+    margin: 0 0 4px;
+}
+
+.post p {
+    margin: 0;
+}

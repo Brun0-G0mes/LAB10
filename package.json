@@ -1,0 +1,16 @@
+{
+  "name": "lab10-bd-update-delete",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAB 10 - BD - Update e Delete",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "body-parser": "^1.20.3",
+    "ejs": "^3.1.10",
+    "mongodb": "4.12.0"
+  }
+}

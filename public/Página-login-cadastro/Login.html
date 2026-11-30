@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Login</title>
+        <link rel="stylesheet" href="/Página-login-cadastro/style-login-cadastro.css">
+    </head>
+
+    <body>
+        <h1>Login</h1>
+
+        <form action="/login" method="post">
+            <p><label for="usuario">Usuário:</label></p>
+            <input type="text" id="usuario" name="usuario" required>
+
+            <p><label for="senha">Senha:</label></p>
+            <input type="password" id="senha" name="senha" required>
+
+            <p><input type="submit" value="Entrar"></p>
+        </form>
+
+        <p>Não possui cadastro? <a href="/cadastra">Cadastre-se</a></p>
+        <p><a href="/">Voltar para a página de projetos</a></p>
+    </body>
+
+</html>

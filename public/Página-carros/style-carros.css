@@ -1,0 +1,55 @@
+body {
+    background-color: #eeeeee;
+    text-align: center;
+    margin: 20px;
+}
+
+form p {
+    margin: 12px 0 4px;
+}
+
+input, button {
+    font-size: 16px;
+    padding: 5px;
+}
+
+.formulario {
+    width: 260px;
+    max-width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.formulario input:not([type="submit"]) {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #777;
+}
+
+.acoes form, .sair {
+    display: inline-block;
+    margin: 3px;
+}
+
+.esgotado {
+    color: #a00000;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 0 8px;
+}

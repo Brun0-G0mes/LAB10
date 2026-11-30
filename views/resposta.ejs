@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+        <meta charset="UTF-8">
+        <title><%= titulo %></title>
+        <link rel="stylesheet" href="/Página-login-cadastro/style-login-cadastro.css">
+    </head>
+
+    <body>
+        <h1><%= titulo %></h1>
+
+        <% if (sucesso) { %>
+            <p class="sucesso"><%= mensagem %></p>
+        <% } else { %>
+            <p class="erro"><%= mensagem %></p>
+        <% } %>
+
+        <p><a href="/login">Voltar para o login</a></p>
+        <p><a href="/cadastra">Ir para o cadastro</a></p>
+        <p><a href="/">Voltar para a página de projetos</a></p>
+    </body>
+
+</html>
